@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рецепт синнабонов с корицей</title>
+     <style>
+
+        body {
+            color: #252633;
+            background-color: #f0f8ff;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        
+        header {
+            background-color: #4682b4;
+            color: #ffffff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        h1 { 
+            margin-top: 0; 
+        }
+
+        nav {
+            background-color: #5f9ea0;
+            padding: 10px 0;
+            text-align: center;
+            border-bottom: 2px solid #252633;
+        }
+
+        nav ul { 
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav li { 
+            display: inline-block; 
+            margin: 0 15px; 
+        }
+        nav a { 
+            color: #ffffff;
+            text-decoration: none; 
+            font-weight: bold;
+        }
+        nav a:hover { 
+            text-decoration: underline;
+        }
+
+        main {
+            display: flex; 
+            width: 80%;
+            max-width: 1200px;
+            margin: 20px auto;
+            gap: 20px;
+            flex-wrap: wrap; 
+        }
+
+        .content-wrapper {
+            display: flex;
+            width: 80%;
+            max-width: 1200px;
+            margin: 20px auto;
+            gap: 20px;
+            flex-wrap: wrap; 
+        }
+
+        section {
+            flex: 3; 
+            min-width: 400px; 
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+        }
+
+        article { 
+            background-color: #e0f2f7; 
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            border-left: 4px solid #4682b4; 
+        }
+
+        aside { 
+            flex: 1; 
+            min-width: 250px; 
+            background-color: #a9d0f5; 
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            height: fit-content; 
+        }
+
+        aside a { 
+            color: #252633;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        aside a:hover {
+            text-decoration: underline;
+        }
+
+        img { 
+            max-width: 100%; 
+            height: auto; 
+            display: block; 
+            margin: 15px 0; 
+            border-radius: 5px; 
+        }
+
+        figure { 
+            margin: 0; 
+            padding: 0;
+            text-align: center; 
+        }
+
+        figcaption { 
+            font-size: 0.9em;
+            color: #555;
+            margin-top: 5px;
+        }
+
+        p {
+            font-size: 1.05em;
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+
+        ol, ul {
+            margin-left: 30px;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #252633;
+            color: #728fa8;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 30px;
+            font-size: 0.95em;
+            border-top: 3px solid #4682b4;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Рецепт синнабонов с корицей</h1>
+        <p>Невероятно вкусные, нежные, очень ароматные, тают во рту!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Первая страница</a></li>
+            <li><a href="page2.html">Следующая страница</a></li>
+           
+        </ul>
+    </nav>
+
+    <div class="content-wrapper"> 
+        <main>
+            <section id="introduction">
+                <p>Булочки Синнабон с корицей можно считать королевами среди сдобных булочек.</p>
+                <p>И это неудивительно: пропитанные нежнейшим сливочным кремом, они имеют восхитительный вкус!</p>
+                <p>И испечь их не так сложно, как может показаться сначала.</p>
+
+                <figure>
+                    <img src="синабб.jpg" alt="Готовые булочки синнабон" height="250px">
+                    <figcaption>Аппетитные синнабоны.</figcaption>
+                </figure>
+            </section>
+
+            <section id="ingredients">
+                <h2>Подробный рецепт</h2>
+                <h3>Список ингредиентов</h3>
+                <ul>
+                    <li>мука — 600-700 г (4-5 стакана);</li>
+                    <li>молоко — 200 мл (4/5 стакана);</li>
+                    <li>яйца — 2 шт.;</li>
+                    <li>сахар — 100 г (1/2 стакана);</li>
+                    <li>масло сливочное — 70-80 г (5 ст.л.);</li>
+                    <li>дрожжи — 50 г свежих (или 11 г сухих);</li>
+                    <li>соль — 1 ч.л.</li>
+                </ul>
+            </section>
+
+            
+                <h3>Этапы приготовления</h3>
+ <article>
+    <ol>
+    <h4>Шаг 1</h4>
+
+    <li>В большой глубокой тарелке смешайте дрожжи и коричневый сахар.</li>
+    <li>Затем разбейте куриные яйца, отделив белки от желтков, и добавьте к ингредиентам только белки.</li>
+    <li>Перемешайте и взбейте полученную массу до пены.</li>
+    <li>Затем добавьте желтки и взбейте массу до пены еще раз.</li>
+    <li>В другой посуде растопите половину сливочного масла.</li>
+    <li>Сюда же добавьте приготовленную ранее смесь ингредиентов, затем молоко и взбейте до появления пенки.</li>
+    <h4>Шаг 2</h4>
+
+    <li>Накройте тесто пищевой пленкой и оставьте его на час. За это время тесто должно подняться.</li>
+    <h4>Шаг 3</h4>
+
+    <li>В глубокой миске смешайте талое сливочное масло и сливочный сыр. Добавьте сахарную пудру и взбейте все с помощью блендера.</li>
+    <h4>Шаг 4</h4>
+
+    <li>На чистой, посыпанной мукой, поверхности тонким слоем раскатайте готовое дрожжевое тесто. Смажьте тесто маслом, посыпьте корицей.</li>
+    <li>Сверните пласт теста в рулет и нарежьте его на кусочки одинакового размера.</li>
+    <h4>Шаг 5</h4>
+
+    <li>На противень положите лист пергамента. Сверху выложите заготовки боковым срезом вверх.</li>
+    <li>Выпекайте синнабоны в разогретой до 180 С духовке в течение 25–30 минут.</li>
+    <li>После дайте булочкам немного остыть</li>
+    </ol>
+    </article>
+            </section>
+        </main>
+<article>
+        <aside>
+            <h3>Еще по теме</h3>
+            <p>
+                
+                <a href="https://1000.menu/cooking/99242-krem-dlya-sinabonov">ПОХОЖИЙ РЕЦЕПТ (крем)</a>
+            </p>
+ </article>           
+            <p>
+                <a href="https://eda.yandex.ru/r/sinnabon_dtqew?placeSlug=cinnabon_dftg3" target="_blank">
+                    <img src="СИННАБОН2.jpg" alt="Синнабоны из печи" width="100%"> 
+                </a>
+            </p>
+            <p>
+                <a href="https://1000.menu/cooking/59300-sdobnye-amerikanskie-bulochki-s-shokoladom-sinabon" target="_blank">
+                    <img src="синнабон3.webp" alt="Синнабончики" width="100%">
+                </a>
+            </p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; Ермакова Анастасия.</p>
+    </footer>
+
+</body>
+</html>
